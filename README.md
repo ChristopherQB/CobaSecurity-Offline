@@ -16,6 +16,8 @@ El modo sin internet arranca la aplicación ya compilada, usa cuentas locales y 
 
 [Arquitectura](#arquitectura) · [API en Java](#api-de-asistencia-manual) · [Inicio en Windows](#inicio-en-windows) · [Pruebas](#pruebas)
 
+Para ver las capturas y la documentación general, consulta el [repositorio principal de CobaSecurity](https://github.com/ChristopherQB/CobaSecurity).
+
 ## Funcionalidades
 
 - **Asistencia biométrica y manual.** Enrolamiento e identificación con un lector ZKTeco ZK9500. Si el USB se desconecta, el personal puede seguir registrando desde la pantalla de asistencia manual.
@@ -101,4 +103,4 @@ El [flujo de GitHub Actions](.github/workflows/pruebas.yml) ejecuta las suites c
 - **Pruebas del plantel pendientes.** Falta validar el flujo completo con el lector físico y los remitentes institucionales. La guía de red local documenta el piloto para varios puestos.
 - **Datos de desarrollo.** Usa alumnos ficticios y conserva fuera de Git las credenciales, las bases escolares y la clave de cifrado de las plantillas biométricas.
 
-**Autor.** [Christopher · GitHub](https://github.com/christomdf-oss)
+**Autor.** [Christopher · GitHub](https://github.com/ChristopherQB)
